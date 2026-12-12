@@ -4,9 +4,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D
 
-####################################################
-#####     V1   Berechnung der Padua-Punkte     #####
-####################################################
 
 # --------------------------------------------------
 # Funktion zur Berechnung der Padua-Punkte
@@ -99,9 +96,6 @@ plot_padua(5)
 #     plot_padua(i)
 
 
-
-
-
 ############################################################################
 #####     Plot_Testfunktionen_Runge-Funktion_&_Exponentialfunktion     #####
 ############################################################################
@@ -152,11 +146,6 @@ ax2.set_zlabel("z")
 plt.tight_layout()
 plt.show()
 
-
-
-#####################################################################################################################
-#####     V9.1   Plot Testfunktion + Interpolationspolynom inkl. maximaler Fehler für Gitter, Padua, Random     #####
-#####################################################################################################################
 
 # --------------------------------------------------
 # Gitterpunkte
@@ -465,14 +454,7 @@ vergleichsplot_3d(runge_funktion, Z, n, "Runge-Funktion (Random)")
 vergleichsplot_3d(exponential_funktion, G, n, "Exponentialfunktion (Gitter)")
 vergleichsplot_3d(exponential_funktion, P, n, "Exponentialfunktion (Padua)")
 vergleichsplot_3d(exponential_funktion, Z, n, "Exponentialfunktion (Random)")
-  
-    
-    
 
-
-###############################################################################################################
-#####     V4_NEU02   Maximaler Fehler bzw. MQF in Abhängigkeit vom Grad n des Interpolationspolynoms      #####
-###############################################################################################################
 
 # --------------------------------------------------
 # Mittlerer quadratischer Fehler (Approximation der L2-Norm)
@@ -659,13 +641,6 @@ error_surface(exponential_funktion, padua_points(n), n,
 error_surface(exponential_funktion, zufalls_punkte(n, 1), n,
               "Fehlerfläche - Random (Exponentialfunktion)")
 
-
-
-
-
-####################################################################################################################
-#####     V6_NEU03   2 Tabellen mit maximaler Fehler, MQF und Lebesgue Konstante für Gitter, Padua, Random     #####
-####################################################################################################################
 
 # --------------------------------------------------
 # Tabelle mit Ergebnissen anzeigen
